@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: our-love-gallery
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SITE_PASSWORD
+        sync: false
+      - key: VIDEO_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: PARTNER_ONE_NAME
+        value: Edrin
+      - key: PARTNER_TWO_NAME
+        value: Swetha
+      - key: ANNIVERSARY_DATE
+        value: "2024-01-01"
+      - key: NODE_ENV
+        value: production
